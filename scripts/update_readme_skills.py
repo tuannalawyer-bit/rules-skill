@@ -40,6 +40,7 @@ def update_readme():
         'safe-rollout-and-migration': 'qa',
         
         'web-scraping-headless': 'automation',
+        'obscura': 'automation',
         'sap-automation-win32': 'automation',
         'agent-desktop': 'automation',
         'cli-anything': 'automation',
