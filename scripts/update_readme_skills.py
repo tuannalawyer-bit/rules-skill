@@ -51,6 +51,12 @@ def update_readme():
         'wincommerce-luminous-liquid-glass': 'media',
         'lucian-uxui': 'media',
         'ui-ux-pro-max': 'media',
+        'canvas-design': 'media',
+        'web-asset-generator': 'media',
+        'shadcn': 'media',
+        'ui-animation': 'media',
+        'frontend-slides': 'media',
+        'unslop-anything': 'media',
         
         'statistical-anomaly-detector': 'data',
         'ml-anomaly-detector': 'data',

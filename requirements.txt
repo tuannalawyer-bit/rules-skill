@@ -24,3 +24,5 @@ easyocr
 moviepy
 pdfplumber
 pypdf
+python-pptx
+reportlab<5.0
